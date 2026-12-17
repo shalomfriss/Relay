@@ -1,0 +1,54 @@
+name: Relay
+options:
+  deploymentTarget:
+    macOS: '15.0'
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    CLANG_CXX_LANGUAGE_STANDARD: 'c++20'
+    GCC_OPTIMIZATION_LEVEL: '2'
+    COMPILER_INDEX_STORE_ENABLE: NO
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  AudioKit:
+    url: https://github.com/AudioKit/AudioKit.git
+    exactVersion: 5.7.2
+targets:
+  Relay:
+    type: application
+    platform: macOS
+    sources: Relay
+    dependencies:
+      - package: AudioKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.relay.modular
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Relay
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.music
+        MARKETING_VERSION: 1.0
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_OBJC_BRIDGING_HEADER: Relay/Audio/RelayDSP.h
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+  RelayTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: RelayTests
+    dependencies:
+      - target: Relay
+      - package: AudioKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.relay.modular.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_OBJC_BRIDGING_HEADER: Relay/Audio/RelayDSP.h
+schemes:
+  Relay:
+    build:
+      targets:
+        Relay: all
+    test:
+      targets:
+        - RelayTests

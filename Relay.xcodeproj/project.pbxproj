@@ -1,0 +1,814 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02888B186B6E075574A530CE /* SoundGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 714B25345D104C057EC091C7 /* SoundGenerator.swift */; };
+		09CD5CA7A011C26B0864D003 /* SoundBuilderSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0505C07121E51D1B0E56DFF8 /* SoundBuilderSheet.swift */; };
+		09E0CEB57AA667B1C3396461 /* KeyboardDock.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0393F85B4431CD98F2344D5 /* KeyboardDock.swift */; };
+		0F77C31D1E4EAF08BA29C288 /* FactoryPatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A9B6250833C4DE5F68421AE /* FactoryPatch.swift */; };
+		0F98440D5DAEA129293E925E /* DisplayDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F913F0C61C2C8C6069D961 /* DisplayDrawing.swift */; };
+		117C217E4B520D42CEE456BB /* ModuleDiagram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DFA53D4470E49C444C5D076 /* ModuleDiagram.swift */; };
+		140E76B0FDCA3B1948BAFF05 /* GenreVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8E78821DBEBE19288F3498C /* GenreVoice.swift */; };
+		166BBF657538DD6B809B21E7 /* RackSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = F541D9CB2AF89FE965E0B1A9 /* RackSource.swift */; };
+		1B97144EF277A533782497A8 /* StatusBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF877E470B799EB6235316DB /* StatusBar.swift */; };
+		2145401BA26C00E55A3CA51C /* RackWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = F080DB7C48DC959DA859B597 /* RackWorkspace.swift */; };
+		219056B62173D2870B383B9B /* CableOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35DD67505A876C45EA894706 /* CableOverlay.swift */; };
+		2659825384C3CF70BF4567BF /* PatchSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4807EAECFE9541C18AAF17D1 /* PatchSidebar.swift */; };
+		29D28BC0B17F69E17B4AE70B /* RackModuleHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B084240B18F4B3A61885EC /* RackModuleHeader.swift */; };
+		312BDB34BDC66B8B793B2665 /* RackControlStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6B7626F5A83188DA841E0B /* RackControlStyle.swift */; };
+		3136DB55C44315D5A8D8EB0C /* OutputDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE46C9DC73823D9BB6F1364 /* OutputDisplay.swift */; };
+		36B0677054BBAF443C3F6407 /* ModuleJacks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17CB5E5AF1391902F93AFB3C /* ModuleJacks.swift */; };
+		3925753E63F46A8EB27D9BB5 /* Patch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EF15EEE53D0066D8A310336 /* Patch.swift */; };
+		48F11FE1DE03D69639DED2CF /* KnobDial.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC1733B39718D9BBB5B0E04C /* KnobDial.swift */; };
+		4900F6EF78F8F5B2F3228ECA /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = 386B180486283FD3DC6FCC9A /* AudioKit */; };
+		4D51EA64C826279303A00B25 /* DrumPattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = 038C718F8D58C21679390CEA /* DrumPattern.swift */; };
+		4DB4466745BB9A7774D5AF41 /* PatchDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1F2B5058358B83091F6536 /* PatchDocument.swift */; };
+		4E22F8D9ED9D99B5907F5039 /* StepCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF720F98623ED6160FFC1E2D /* StepCell.swift */; };
+		505AB2FC68E0D00C11C00FB4 /* RackMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F63A43D19B1B6A831C1CA54 /* RackMetrics.swift */; };
+		507FAA7364E69C24F4219CB7 /* CableCurve.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CCDB5B59E0F26BDA68C6F8B /* CableCurve.swift */; };
+		53A15862D65BF024BB237788 /* RenderCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B759619432763F2C803E1D2 /* RenderCore.swift */; };
+		5537BF2868592255AAF0F670 /* RelayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 948EF6B3DA85FF1BA8CFC6EE /* RelayApp.swift */; };
+		5A65F9BF08AACAE854656605 /* RackAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CFD8813A25A04380D21C8D6 /* RackAudio.swift */; };
+		5F3A66C485EC15F2FEA1E3B4 /* RackRails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A1C26FC59D24EDE09F7341 /* RackRails.swift */; };
+		656AEA65DA8A419F9B16E0E5 /* ModuleKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73FB16C0EC1429BEBEFEF3D /* ModuleKind.swift */; };
+		66C97F162F379DCFD26E12B0 /* SoundPatchBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B73474D3113DBF7CE3F8D26 /* SoundPatchBuilder.swift */; };
+		68A470B20C79A16650FD2DFD /* RackPanelDrag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F217DA84C1C10D3835A375 /* RackPanelDrag.swift */; };
+		68FD726DF8D77A33ED33CFE0 /* MIDIInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF5E67287A3039732DCDA5A /* MIDIInput.swift */; };
+		694ADCB8159AE6045F3C59D3 /* RackLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1E10658C04D4EFA24D510B /* RackLayout.swift */; };
+		6D14DC4BBEAEC3D48D2DAD56 /* RackDragRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65081C8442F5AB0D90C3FE7A /* RackDragRegion.swift */; };
+		6F0361C2791D67549474B8FF /* RackCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B05C0941511A42CE954EFFF9 /* RackCommands.swift */; };
+		71919B7F99D26BCFA694E7E7 /* RelayMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B2DA3B3551E0CE06DC145D /* RelayMark.swift */; };
+		7F7EE49FC9E41AC8F8E85FFE /* ModuleSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8328A2F82EAA03A1D38B3000 /* ModuleSpec.swift */; };
+		805FC1F71935D1871D4D3F36 /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = D05234B103BCE9E0793C69A9 /* AudioKit */; };
+		81278ECE38082C742C68BBB3 /* StepDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 458786CA79A6DD0112F42F90 /* StepDisplay.swift */; };
+		83081C0C35149CC7854B217E /* PresetRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 017375FAB39545734E44F267 /* PresetRow.swift */; };
+		83A8BA29AC759A450A261572 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 359767A5465051721E7F2076 /* Assets.xcassets */; };
+		84CDA07E4C022F4FB6D84435 /* TransportBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C1FA16E27A442498A2AB8E8 /* TransportBar.swift */; };
+		860645220CA0DA0AF228E7AE /* JackSocket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 755CA55DB72E1366D5DAFBE5 /* JackSocket.swift */; };
+		89274154E62C909CF835DD21 /* ModuleCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A109FEAE3E8AE685C0107276 /* ModuleCatalog.swift */; };
+		8970947D4F5A34472265879D /* ComputerKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C564F121169C58BAE941514 /* ComputerKeyboard.swift */; };
+		89FA90258EC67FB962850551 /* ModuleMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50A33C9AE7DDE07AB30ADD5 /* ModuleMenu.swift */; };
+		8C4E7B614CB054691690129A /* GenreCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3FFFF2A185C499810E21E3 /* GenreCatalog.swift */; };
+		8CBAF1FE9FD1186065B52A7B /* RackCoordinateReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00ADE5EB63FE682FB63AE2D6 /* RackCoordinateReference.swift */; };
+		8D8144D874E94FBA417B191B /* WorkspaceHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4D05805F4EA1118EC5037C /* WorkspaceHeader.swift */; };
+		8F5D7581C0B486630B6DA805 /* RackRenderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BAAC5CE6A58DB0E749AACC /* RackRenderTests.swift */; };
+		9451908A045D8739CF10724C /* GenrePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFDC7D7E76434117B742A355 /* GenrePreset.swift */; };
+		96DEA692C75F98ED3CB07C87 /* AudioKit-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = AE8E67EE3BF8A6FE7CC00B93 /* AudioKit-LICENSE.txt */; };
+		9853F8A9EA06ED678B9C975F /* ModuleDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD57D227A47F3C614F0F82A4 /* ModuleDisplay.swift */; };
+		9BF8766AE86FA077A632E54A /* ScopeDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80BFE514A2AAA3CFB4091AE1 /* ScopeDisplay.swift */; };
+		9EEBBDBEEE6063ABB08ED12F /* AmberGauge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49D15AF033F5D1B762EDAA5B /* AmberGauge.swift */; };
+		9F492265F3316AB8CC8CC7A1 /* RackKnob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C02DF41E49D9FD7CB5F9E5 /* RackKnob.swift */; };
+		A74A29B7250E425D8ABC928A /* ModulePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8989FC4421845EDC4CAF97E /* ModulePanel.swift */; };
+		A8A91E97C31B47C0426D278D /* RackEditingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7CDDBDB47B70C617CB61377 /* RackEditingTests.swift */; };
+		A981F092CB041CA22B0F52FC /* RackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D905092526BD018BACEE59 /* RackStore.swift */; };
+		AA610672864F8230EB6905A6 /* SoundBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03ACCC77384E0A6ECE39AF1B /* SoundBuilderTests.swift */; };
+		ABD14542CBDBFBCD5FC40223 /* ModuleLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E531CCD4484298D3FD3B39F /* ModuleLibrary.swift */; };
+		AC5228DD8507CA46A5AD8279 /* JackOffsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D9EB6B1D5715D1F39B5970F /* JackOffsets.swift */; };
+		AD44A2A27B1226820B405B1B /* RackMasterPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9EF564C8C2789A69B7CD06 /* RackMasterPanel.swift */; };
+		AE03ECE7576A94C96FA825EB /* ModuleParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = E30FD7572A713197BAC7A887 /* ModuleParameters.swift */; };
+		AEA15293AD90A608ECCC4A18 /* PanelFinish.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369C7494A1F85CF99F757AB8 /* PanelFinish.swift */; };
+		AF1F5B56B7E4546DF947755B /* TempoControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0420383D87E3E55D39738CF /* TempoControl.swift */; };
+		B241D12733E3B25779E6924F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB0C420A3D154DBA6001D66 /* Theme.swift */; };
+		B272B09C56647B6C04B94E1C /* OnDeviceSoundDesigner.swift in Sources */ = {isa = PBXBuildFile; fileRef = E08FBBBA19115C8DD60E2CB6 /* OnDeviceSoundDesigner.swift */; };
+		BB426F7EF59BBF48A5C2412C /* WalnutCheek.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE31C4126E14FC153BE21215 /* WalnutCheek.swift */; };
+		BC553ACFB7AB87DA693F5B64 /* MIDIInputTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74C12616E4E5063B959C381D /* MIDIInputTests.swift */; };
+		C3A3B35892FBC0C126B25DCF /* EmptyBay.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD914CA50FB25F9E04DCD9F4 /* EmptyBay.swift */; };
+		C714138D6CD5E277B9F9D1B9 /* PatchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B46C2C09C73D3EBA46F051AF /* PatchTests.swift */; };
+		C86DC015A3C6F5E91BF7591C /* RackRail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19C277BA1E0B5A7C4C5A8C01 /* RackRail.swift */; };
+		D2E0D618543D50ADC00CAFA5 /* RackSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19F7E21DF2CBAE9FF0903291 /* RackSurface.swift */; };
+		D4506AB7734D2BB8D01AE4C2 /* DrumGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B6D06BE7B01B8FE498B8FD9 /* DrumGrid.swift */; };
+		D537B811790318E2983409CD /* PatchingGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A8449F6A8F39C672B5C24FF /* PatchingGuide.swift */; };
+		DC97632390C713C3CA33BF4A /* SignalLegend.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C264443D9E7FE9AF7FCF8F /* SignalLegend.swift */; };
+		DCC25494AF1C3EC595AAC7CD /* SoundPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67FD671DDFF57326EE533164 /* SoundPlan.swift */; };
+		DD8DA5D1431C3C955E86297F /* RackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716505DCBBC7BE0D4A174BB3 /* RackView.swift */; };
+		E4A758FA19BA9FAC025BA3B6 /* PianoKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A928C202517EF61CC7D3A3 /* PianoKey.swift */; };
+		E83C867B36AE907F20BA6036 /* SoundPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = F63A2FDAABEF8F4D0B36A23A /* SoundPrompt.swift */; };
+		F04FCC624D660E58CEED38E6 /* RelayDSP.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 31D0DAF1703660BAEB1E0253 /* RelayDSP.cpp */; };
+		F0B6BEB81EF7F2EB5AD2B645 /* JackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB9724FDF38B43812ACA123 /* JackView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		56659E1809A0C78F49479215 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00400E7BA46B4893DB3DAE46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00CC2921912F47FC3C6615F8;
+			remoteInfo = Relay;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00ADE5EB63FE682FB63AE2D6 /* RackCoordinateReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackCoordinateReference.swift; sourceTree = "<group>"; };
+		017375FAB39545734E44F267 /* PresetRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetRow.swift; sourceTree = "<group>"; };
+		038C718F8D58C21679390CEA /* DrumPattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumPattern.swift; sourceTree = "<group>"; };
+		03ACCC77384E0A6ECE39AF1B /* SoundBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundBuilderTests.swift; sourceTree = "<group>"; };
+		0505C07121E51D1B0E56DFF8 /* SoundBuilderSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundBuilderSheet.swift; sourceTree = "<group>"; };
+		0B6D06BE7B01B8FE498B8FD9 /* DrumGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrumGrid.swift; sourceTree = "<group>"; };
+		0B759619432763F2C803E1D2 /* RenderCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderCore.swift; sourceTree = "<group>"; };
+		0C564F121169C58BAE941514 /* ComputerKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComputerKeyboard.swift; sourceTree = "<group>"; };
+		0E531CCD4484298D3FD3B39F /* ModuleLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleLibrary.swift; sourceTree = "<group>"; };
+		0F63A43D19B1B6A831C1CA54 /* RackMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackMetrics.swift; sourceTree = "<group>"; };
+		17CB5E5AF1391902F93AFB3C /* ModuleJacks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleJacks.swift; sourceTree = "<group>"; };
+		18D905092526BD018BACEE59 /* RackStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackStore.swift; sourceTree = "<group>"; };
+		19C277BA1E0B5A7C4C5A8C01 /* RackRail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackRail.swift; sourceTree = "<group>"; };
+		19F7E21DF2CBAE9FF0903291 /* RackSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackSurface.swift; sourceTree = "<group>"; };
+		1C6B7626F5A83188DA841E0B /* RackControlStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackControlStyle.swift; sourceTree = "<group>"; };
+		2A8449F6A8F39C672B5C24FF /* PatchingGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchingGuide.swift; sourceTree = "<group>"; };
+		2B3FFFF2A185C499810E21E3 /* GenreCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreCatalog.swift; sourceTree = "<group>"; };
+		2C1F2B5058358B83091F6536 /* PatchDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchDocument.swift; sourceTree = "<group>"; };
+		2D9EB6B1D5715D1F39B5970F /* JackOffsets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JackOffsets.swift; sourceTree = "<group>"; };
+		2DFA53D4470E49C444C5D076 /* ModuleDiagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleDiagram.swift; sourceTree = "<group>"; };
+		31D0DAF1703660BAEB1E0253 /* RelayDSP.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RelayDSP.cpp; sourceTree = "<group>"; };
+		359767A5465051721E7F2076 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		35DD67505A876C45EA894706 /* CableOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableOverlay.swift; sourceTree = "<group>"; };
+		369C7494A1F85CF99F757AB8 /* PanelFinish.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelFinish.swift; sourceTree = "<group>"; };
+		37A1C26FC59D24EDE09F7341 /* RackRails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackRails.swift; sourceTree = "<group>"; };
+		3AB0C420A3D154DBA6001D66 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		3B73474D3113DBF7CE3F8D26 /* SoundPatchBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPatchBuilder.swift; sourceTree = "<group>"; };
+		3F5ACB4DC7ECB3666E358405 /* RelayDSP.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RelayDSP.h; sourceTree = "<group>"; };
+		458786CA79A6DD0112F42F90 /* StepDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepDisplay.swift; sourceTree = "<group>"; };
+		4807EAECFE9541C18AAF17D1 /* PatchSidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchSidebar.swift; sourceTree = "<group>"; };
+		49D15AF033F5D1B762EDAA5B /* AmberGauge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmberGauge.swift; sourceTree = "<group>"; };
+		4FF5E67287A3039732DCDA5A /* MIDIInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIInput.swift; sourceTree = "<group>"; };
+		5C9EF564C8C2789A69B7CD06 /* RackMasterPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackMasterPanel.swift; sourceTree = "<group>"; };
+		5FB9724FDF38B43812ACA123 /* JackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JackView.swift; sourceTree = "<group>"; };
+		65081C8442F5AB0D90C3FE7A /* RackDragRegion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackDragRegion.swift; sourceTree = "<group>"; };
+		67FD671DDFF57326EE533164 /* SoundPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPlan.swift; sourceTree = "<group>"; };
+		6A9B6250833C4DE5F68421AE /* FactoryPatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactoryPatch.swift; sourceTree = "<group>"; };
+		6C1FA16E27A442498A2AB8E8 /* TransportBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportBar.swift; sourceTree = "<group>"; };
+		714B25345D104C057EC091C7 /* SoundGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundGenerator.swift; sourceTree = "<group>"; };
+		716505DCBBC7BE0D4A174BB3 /* RackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackView.swift; sourceTree = "<group>"; };
+		74C12616E4E5063B959C381D /* MIDIInputTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MIDIInputTests.swift; sourceTree = "<group>"; };
+		755CA55DB72E1366D5DAFBE5 /* JackSocket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JackSocket.swift; sourceTree = "<group>"; };
+		77F217DA84C1C10D3835A375 /* RackPanelDrag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackPanelDrag.swift; sourceTree = "<group>"; };
+		7BE46C9DC73823D9BB6F1364 /* OutputDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputDisplay.swift; sourceTree = "<group>"; };
+		80BFE514A2AAA3CFB4091AE1 /* ScopeDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScopeDisplay.swift; sourceTree = "<group>"; };
+		8328A2F82EAA03A1D38B3000 /* ModuleSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleSpec.swift; sourceTree = "<group>"; };
+		85C02DF41E49D9FD7CB5F9E5 /* RackKnob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackKnob.swift; sourceTree = "<group>"; };
+		8B4D05805F4EA1118EC5037C /* WorkspaceHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceHeader.swift; sourceTree = "<group>"; };
+		8CFD8813A25A04380D21C8D6 /* RackAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackAudio.swift; sourceTree = "<group>"; };
+		948EF6B3DA85FF1BA8CFC6EE /* RelayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayApp.swift; sourceTree = "<group>"; };
+		9CCDB5B59E0F26BDA68C6F8B /* CableCurve.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CableCurve.swift; sourceTree = "<group>"; };
+		9EF15EEE53D0066D8A310336 /* Patch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Patch.swift; sourceTree = "<group>"; };
+		A0420383D87E3E55D39738CF /* TempoControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoControl.swift; sourceTree = "<group>"; };
+		A109FEAE3E8AE685C0107276 /* ModuleCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleCatalog.swift; sourceTree = "<group>"; };
+		A3B2DA3B3551E0CE06DC145D /* RelayMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayMark.swift; sourceTree = "<group>"; };
+		A9B084240B18F4B3A61885EC /* RackModuleHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackModuleHeader.swift; sourceTree = "<group>"; };
+		AD914CA50FB25F9E04DCD9F4 /* EmptyBay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyBay.swift; sourceTree = "<group>"; };
+		AE8E67EE3BF8A6FE7CC00B93 /* AudioKit-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "AudioKit-LICENSE.txt"; sourceTree = "<group>"; };
+		B0393F85B4431CD98F2344D5 /* KeyboardDock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardDock.swift; sourceTree = "<group>"; };
+		B05C0941511A42CE954EFFF9 /* RackCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackCommands.swift; sourceTree = "<group>"; };
+		B2640FB004F58617990C7498 /* Relay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Relay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B46C2C09C73D3EBA46F051AF /* PatchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchTests.swift; sourceTree = "<group>"; };
+		B73FB16C0EC1429BEBEFEF3D /* ModuleKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleKind.swift; sourceTree = "<group>"; };
+		BABB516AF90FA95A49A1731E /* RelayTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RelayTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7CDDBDB47B70C617CB61377 /* RackEditingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackEditingTests.swift; sourceTree = "<group>"; };
+		CF720F98623ED6160FFC1E2D /* StepCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepCell.swift; sourceTree = "<group>"; };
+		D4A928C202517EF61CC7D3A3 /* PianoKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoKey.swift; sourceTree = "<group>"; };
+		D8989FC4421845EDC4CAF97E /* ModulePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModulePanel.swift; sourceTree = "<group>"; };
+		D8BAAC5CE6A58DB0E749AACC /* RackRenderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackRenderTests.swift; sourceTree = "<group>"; };
+		DE31C4126E14FC153BE21215 /* WalnutCheek.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutCheek.swift; sourceTree = "<group>"; };
+		DF877E470B799EB6235316DB /* StatusBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBar.swift; sourceTree = "<group>"; };
+		E08FBBBA19115C8DD60E2CB6 /* OnDeviceSoundDesigner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceSoundDesigner.swift; sourceTree = "<group>"; };
+		E0F913F0C61C2C8C6069D961 /* DisplayDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayDrawing.swift; sourceTree = "<group>"; };
+		E1C264443D9E7FE9AF7FCF8F /* SignalLegend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalLegend.swift; sourceTree = "<group>"; };
+		E30FD7572A713197BAC7A887 /* ModuleParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleParameters.swift; sourceTree = "<group>"; };
+		E50A33C9AE7DDE07AB30ADD5 /* ModuleMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleMenu.swift; sourceTree = "<group>"; };
+		E8E78821DBEBE19288F3498C /* GenreVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenreVoice.swift; sourceTree = "<group>"; };
+		EC1733B39718D9BBB5B0E04C /* KnobDial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnobDial.swift; sourceTree = "<group>"; };
+		EFDC7D7E76434117B742A355 /* GenrePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenrePreset.swift; sourceTree = "<group>"; };
+		F080DB7C48DC959DA859B597 /* RackWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackWorkspace.swift; sourceTree = "<group>"; };
+		F541D9CB2AF89FE965E0B1A9 /* RackSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackSource.swift; sourceTree = "<group>"; };
+		F63A2FDAABEF8F4D0B36A23A /* SoundPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPrompt.swift; sourceTree = "<group>"; };
+		FD57D227A47F3C614F0F82A4 /* ModuleDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleDisplay.swift; sourceTree = "<group>"; };
+		FE1E10658C04D4EFA24D510B /* RackLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RackLayout.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		190866553254ED71C883676A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				805FC1F71935D1871D4D3F36 /* AudioKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF50208E6B06E9FF6A31ED33 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4900F6EF78F8F5B2F3228ECA /* AudioKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BFBA766DE2B33272BBB2645 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AE8E67EE3BF8A6FE7CC00B93 /* AudioKit-LICENSE.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2341DF9C92A2AECB8ED53764 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				038C718F8D58C21679390CEA /* DrumPattern.swift */,
+				6A9B6250833C4DE5F68421AE /* FactoryPatch.swift */,
+				2B3FFFF2A185C499810E21E3 /* GenreCatalog.swift */,
+				EFDC7D7E76434117B742A355 /* GenrePreset.swift */,
+				E8E78821DBEBE19288F3498C /* GenreVoice.swift */,
+				A109FEAE3E8AE685C0107276 /* ModuleCatalog.swift */,
+				B73FB16C0EC1429BEBEFEF3D /* ModuleKind.swift */,
+				8328A2F82EAA03A1D38B3000 /* ModuleSpec.swift */,
+				E08FBBBA19115C8DD60E2CB6 /* OnDeviceSoundDesigner.swift */,
+				9EF15EEE53D0066D8A310336 /* Patch.swift */,
+				2C1F2B5058358B83091F6536 /* PatchDocument.swift */,
+				FE1E10658C04D4EFA24D510B /* RackLayout.swift */,
+				18D905092526BD018BACEE59 /* RackStore.swift */,
+				714B25345D104C057EC091C7 /* SoundGenerator.swift */,
+				3B73474D3113DBF7CE3F8D26 /* SoundPatchBuilder.swift */,
+				67FD671DDFF57326EE533164 /* SoundPlan.swift */,
+				F63A2FDAABEF8F4D0B36A23A /* SoundPrompt.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		7E4155748511C59DB0A13B3B /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				4FF5E67287A3039732DCDA5A /* MIDIInput.swift */,
+				8CFD8813A25A04380D21C8D6 /* RackAudio.swift */,
+				F541D9CB2AF89FE965E0B1A9 /* RackSource.swift */,
+				31D0DAF1703660BAEB1E0253 /* RelayDSP.cpp */,
+				3F5ACB4DC7ECB3666E358405 /* RelayDSP.h */,
+				0B759619432763F2C803E1D2 /* RenderCore.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		8108792C7BDAA099F962E116 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B2640FB004F58617990C7498 /* Relay.app */,
+				BABB516AF90FA95A49A1731E /* RelayTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DC658091D1A7F7FB428FB8C2 = {
+			isa = PBXGroup;
+			children = (
+				E543C263B165077F89769C48 /* Relay */,
+				E9C14B8A9590FCA3EDCFEAEA /* RelayTests */,
+				8108792C7BDAA099F962E116 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E543C263B165077F89769C48 /* Relay */ = {
+			isa = PBXGroup;
+			children = (
+				359767A5465051721E7F2076 /* Assets.xcassets */,
+				948EF6B3DA85FF1BA8CFC6EE /* RelayApp.swift */,
+				7E4155748511C59DB0A13B3B /* Audio */,
+				F8234EC2B048ED741F8B642A /* Interface */,
+				2341DF9C92A2AECB8ED53764 /* Model */,
+				1BFBA766DE2B33272BBB2645 /* Resources */,
+			);
+			path = Relay;
+			sourceTree = "<group>";
+		};
+		E9C14B8A9590FCA3EDCFEAEA /* RelayTests */ = {
+			isa = PBXGroup;
+			children = (
+				74C12616E4E5063B959C381D /* MIDIInputTests.swift */,
+				B46C2C09C73D3EBA46F051AF /* PatchTests.swift */,
+				C7CDDBDB47B70C617CB61377 /* RackEditingTests.swift */,
+				D8BAAC5CE6A58DB0E749AACC /* RackRenderTests.swift */,
+				03ACCC77384E0A6ECE39AF1B /* SoundBuilderTests.swift */,
+			);
+			path = RelayTests;
+			sourceTree = "<group>";
+		};
+		F8234EC2B048ED741F8B642A /* Interface */ = {
+			isa = PBXGroup;
+			children = (
+				49D15AF033F5D1B762EDAA5B /* AmberGauge.swift */,
+				9CCDB5B59E0F26BDA68C6F8B /* CableCurve.swift */,
+				35DD67505A876C45EA894706 /* CableOverlay.swift */,
+				0C564F121169C58BAE941514 /* ComputerKeyboard.swift */,
+				E0F913F0C61C2C8C6069D961 /* DisplayDrawing.swift */,
+				0B6D06BE7B01B8FE498B8FD9 /* DrumGrid.swift */,
+				AD914CA50FB25F9E04DCD9F4 /* EmptyBay.swift */,
+				2D9EB6B1D5715D1F39B5970F /* JackOffsets.swift */,
+				755CA55DB72E1366D5DAFBE5 /* JackSocket.swift */,
+				5FB9724FDF38B43812ACA123 /* JackView.swift */,
+				B0393F85B4431CD98F2344D5 /* KeyboardDock.swift */,
+				EC1733B39718D9BBB5B0E04C /* KnobDial.swift */,
+				2DFA53D4470E49C444C5D076 /* ModuleDiagram.swift */,
+				FD57D227A47F3C614F0F82A4 /* ModuleDisplay.swift */,
+				17CB5E5AF1391902F93AFB3C /* ModuleJacks.swift */,
+				0E531CCD4484298D3FD3B39F /* ModuleLibrary.swift */,
+				E50A33C9AE7DDE07AB30ADD5 /* ModuleMenu.swift */,
+				D8989FC4421845EDC4CAF97E /* ModulePanel.swift */,
+				E30FD7572A713197BAC7A887 /* ModuleParameters.swift */,
+				7BE46C9DC73823D9BB6F1364 /* OutputDisplay.swift */,
+				369C7494A1F85CF99F757AB8 /* PanelFinish.swift */,
+				2A8449F6A8F39C672B5C24FF /* PatchingGuide.swift */,
+				4807EAECFE9541C18AAF17D1 /* PatchSidebar.swift */,
+				D4A928C202517EF61CC7D3A3 /* PianoKey.swift */,
+				017375FAB39545734E44F267 /* PresetRow.swift */,
+				B05C0941511A42CE954EFFF9 /* RackCommands.swift */,
+				1C6B7626F5A83188DA841E0B /* RackControlStyle.swift */,
+				00ADE5EB63FE682FB63AE2D6 /* RackCoordinateReference.swift */,
+				65081C8442F5AB0D90C3FE7A /* RackDragRegion.swift */,
+				85C02DF41E49D9FD7CB5F9E5 /* RackKnob.swift */,
+				5C9EF564C8C2789A69B7CD06 /* RackMasterPanel.swift */,
+				0F63A43D19B1B6A831C1CA54 /* RackMetrics.swift */,
+				A9B084240B18F4B3A61885EC /* RackModuleHeader.swift */,
+				77F217DA84C1C10D3835A375 /* RackPanelDrag.swift */,
+				19C277BA1E0B5A7C4C5A8C01 /* RackRail.swift */,
+				37A1C26FC59D24EDE09F7341 /* RackRails.swift */,
+				19F7E21DF2CBAE9FF0903291 /* RackSurface.swift */,
+				716505DCBBC7BE0D4A174BB3 /* RackView.swift */,
+				F080DB7C48DC959DA859B597 /* RackWorkspace.swift */,
+				A3B2DA3B3551E0CE06DC145D /* RelayMark.swift */,
+				80BFE514A2AAA3CFB4091AE1 /* ScopeDisplay.swift */,
+				E1C264443D9E7FE9AF7FCF8F /* SignalLegend.swift */,
+				0505C07121E51D1B0E56DFF8 /* SoundBuilderSheet.swift */,
+				DF877E470B799EB6235316DB /* StatusBar.swift */,
+				CF720F98623ED6160FFC1E2D /* StepCell.swift */,
+				458786CA79A6DD0112F42F90 /* StepDisplay.swift */,
+				A0420383D87E3E55D39738CF /* TempoControl.swift */,
+				3AB0C420A3D154DBA6001D66 /* Theme.swift */,
+				6C1FA16E27A442498A2AB8E8 /* TransportBar.swift */,
+				DE31C4126E14FC153BE21215 /* WalnutCheek.swift */,
+				8B4D05805F4EA1118EC5037C /* WorkspaceHeader.swift */,
+			);
+			path = Interface;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00CC2921912F47FC3C6615F8 /* Relay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 123F6CBD015F52CA68038BCE /* Build configuration list for PBXNativeTarget "Relay" */;
+			buildPhases = (
+				EC79C452CC5E84280E112945 /* Sources */,
+				B2BD664DAF308B86A7FDF1AC /* Resources */,
+				EF50208E6B06E9FF6A31ED33 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Relay;
+			packageProductDependencies = (
+				386B180486283FD3DC6FCC9A /* AudioKit */,
+			);
+			productName = Relay;
+			productReference = B2640FB004F58617990C7498 /* Relay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		22D63D7F51BA7ACCC91FF884 /* RelayTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E227B8FDC7CB304FEE66DF90 /* Build configuration list for PBXNativeTarget "RelayTests" */;
+			buildPhases = (
+				A5E928E34BD5CECB56D64538 /* Sources */,
+				190866553254ED71C883676A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B789F58BB61B880D7F193A2B /* PBXTargetDependency */,
+			);
+			name = RelayTests;
+			packageProductDependencies = (
+				D05234B103BCE9E0793C69A9 /* AudioKit */,
+			);
+			productName = RelayTests;
+			productReference = BABB516AF90FA95A49A1731E /* RelayTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00400E7BA46B4893DB3DAE46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1200;
+				TargetAttributes = {
+					00CC2921912F47FC3C6615F8 = {
+						ProvisioningStyle = Automatic;
+					};
+					22D63D7F51BA7ACCC91FF884 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CAE7F6E0ECA548A1858A3109 /* Build configuration list for PBXProject "Relay" */;
+			compatibilityVersion = "Xcode 11.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DC658091D1A7F7FB428FB8C2;
+			packageReferences = (
+				5E8690DF1DF32EAFC63D97B8 /* XCRemoteSwiftPackageReference "AudioKit" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00CC2921912F47FC3C6615F8 /* Relay */,
+				22D63D7F51BA7ACCC91FF884 /* RelayTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B2BD664DAF308B86A7FDF1AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83A8BA29AC759A450A261572 /* Assets.xcassets in Resources */,
+				96DEA692C75F98ED3CB07C87 /* AudioKit-LICENSE.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A5E928E34BD5CECB56D64538 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC553ACFB7AB87DA693F5B64 /* MIDIInputTests.swift in Sources */,
+				C714138D6CD5E277B9F9D1B9 /* PatchTests.swift in Sources */,
+				A8A91E97C31B47C0426D278D /* RackEditingTests.swift in Sources */,
+				8F5D7581C0B486630B6DA805 /* RackRenderTests.swift in Sources */,
+				AA610672864F8230EB6905A6 /* SoundBuilderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC79C452CC5E84280E112945 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EEBBDBEEE6063ABB08ED12F /* AmberGauge.swift in Sources */,
+				507FAA7364E69C24F4219CB7 /* CableCurve.swift in Sources */,
+				219056B62173D2870B383B9B /* CableOverlay.swift in Sources */,
+				8970947D4F5A34472265879D /* ComputerKeyboard.swift in Sources */,
+				0F98440D5DAEA129293E925E /* DisplayDrawing.swift in Sources */,
+				D4506AB7734D2BB8D01AE4C2 /* DrumGrid.swift in Sources */,
+				4D51EA64C826279303A00B25 /* DrumPattern.swift in Sources */,
+				C3A3B35892FBC0C126B25DCF /* EmptyBay.swift in Sources */,
+				0F77C31D1E4EAF08BA29C288 /* FactoryPatch.swift in Sources */,
+				8C4E7B614CB054691690129A /* GenreCatalog.swift in Sources */,
+				9451908A045D8739CF10724C /* GenrePreset.swift in Sources */,
+				140E76B0FDCA3B1948BAFF05 /* GenreVoice.swift in Sources */,
+				AC5228DD8507CA46A5AD8279 /* JackOffsets.swift in Sources */,
+				860645220CA0DA0AF228E7AE /* JackSocket.swift in Sources */,
+				F0B6BEB81EF7F2EB5AD2B645 /* JackView.swift in Sources */,
+				09E0CEB57AA667B1C3396461 /* KeyboardDock.swift in Sources */,
+				48F11FE1DE03D69639DED2CF /* KnobDial.swift in Sources */,
+				68FD726DF8D77A33ED33CFE0 /* MIDIInput.swift in Sources */,
+				89274154E62C909CF835DD21 /* ModuleCatalog.swift in Sources */,
+				117C217E4B520D42CEE456BB /* ModuleDiagram.swift in Sources */,
+				9853F8A9EA06ED678B9C975F /* ModuleDisplay.swift in Sources */,
+				36B0677054BBAF443C3F6407 /* ModuleJacks.swift in Sources */,
+				656AEA65DA8A419F9B16E0E5 /* ModuleKind.swift in Sources */,
+				ABD14542CBDBFBCD5FC40223 /* ModuleLibrary.swift in Sources */,
+				89FA90258EC67FB962850551 /* ModuleMenu.swift in Sources */,
+				A74A29B7250E425D8ABC928A /* ModulePanel.swift in Sources */,
+				AE03ECE7576A94C96FA825EB /* ModuleParameters.swift in Sources */,
+				7F7EE49FC9E41AC8F8E85FFE /* ModuleSpec.swift in Sources */,
+				B272B09C56647B6C04B94E1C /* OnDeviceSoundDesigner.swift in Sources */,
+				3136DB55C44315D5A8D8EB0C /* OutputDisplay.swift in Sources */,
+				AEA15293AD90A608ECCC4A18 /* PanelFinish.swift in Sources */,
+				3925753E63F46A8EB27D9BB5 /* Patch.swift in Sources */,
+				4DB4466745BB9A7774D5AF41 /* PatchDocument.swift in Sources */,
+				2659825384C3CF70BF4567BF /* PatchSidebar.swift in Sources */,
+				D537B811790318E2983409CD /* PatchingGuide.swift in Sources */,
+				E4A758FA19BA9FAC025BA3B6 /* PianoKey.swift in Sources */,
+				83081C0C35149CC7854B217E /* PresetRow.swift in Sources */,
+				5A65F9BF08AACAE854656605 /* RackAudio.swift in Sources */,
+				6F0361C2791D67549474B8FF /* RackCommands.swift in Sources */,
+				312BDB34BDC66B8B793B2665 /* RackControlStyle.swift in Sources */,
+				8CBAF1FE9FD1186065B52A7B /* RackCoordinateReference.swift in Sources */,
+				6D14DC4BBEAEC3D48D2DAD56 /* RackDragRegion.swift in Sources */,
+				9F492265F3316AB8CC8CC7A1 /* RackKnob.swift in Sources */,
+				694ADCB8159AE6045F3C59D3 /* RackLayout.swift in Sources */,
+				AD44A2A27B1226820B405B1B /* RackMasterPanel.swift in Sources */,
+				505AB2FC68E0D00C11C00FB4 /* RackMetrics.swift in Sources */,
+				29D28BC0B17F69E17B4AE70B /* RackModuleHeader.swift in Sources */,
+				68A470B20C79A16650FD2DFD /* RackPanelDrag.swift in Sources */,
+				C86DC015A3C6F5E91BF7591C /* RackRail.swift in Sources */,
+				5F3A66C485EC15F2FEA1E3B4 /* RackRails.swift in Sources */,
+				166BBF657538DD6B809B21E7 /* RackSource.swift in Sources */,
+				A981F092CB041CA22B0F52FC /* RackStore.swift in Sources */,
+				D2E0D618543D50ADC00CAFA5 /* RackSurface.swift in Sources */,
+				DD8DA5D1431C3C955E86297F /* RackView.swift in Sources */,
+				2145401BA26C00E55A3CA51C /* RackWorkspace.swift in Sources */,
+				5537BF2868592255AAF0F670 /* RelayApp.swift in Sources */,
+				F04FCC624D660E58CEED38E6 /* RelayDSP.cpp in Sources */,
+				71919B7F99D26BCFA694E7E7 /* RelayMark.swift in Sources */,
+				53A15862D65BF024BB237788 /* RenderCore.swift in Sources */,
+				9BF8766AE86FA077A632E54A /* ScopeDisplay.swift in Sources */,
+				DC97632390C713C3CA33BF4A /* SignalLegend.swift in Sources */,
+				09CD5CA7A011C26B0864D003 /* SoundBuilderSheet.swift in Sources */,
+				02888B186B6E075574A530CE /* SoundGenerator.swift in Sources */,
+				66C97F162F379DCFD26E12B0 /* SoundPatchBuilder.swift in Sources */,
+				DCC25494AF1C3EC595AAC7CD /* SoundPlan.swift in Sources */,
+				E83C867B36AE907F20BA6036 /* SoundPrompt.swift in Sources */,
+				1B97144EF277A533782497A8 /* StatusBar.swift in Sources */,
+				4E22F8D9ED9D99B5907F5039 /* StepCell.swift in Sources */,
+				81278ECE38082C742C68BBB3 /* StepDisplay.swift in Sources */,
+				AF1F5B56B7E4546DF947755B /* TempoControl.swift in Sources */,
+				B241D12733E3B25779E6924F /* Theme.swift in Sources */,
+				84CDA07E4C022F4FB6D84435 /* TransportBar.swift in Sources */,
+				BB426F7EF59BBF48A5C2412C /* WalnutCheek.swift in Sources */,
+				8D8144D874E94FBA417B191B /* WorkspaceHeader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B789F58BB61B880D7F193A2B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00CC2921912F47FC3C6615F8 /* Relay */;
+			targetProxy = 56659E1809A0C78F49479215 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2081E5984332363D157E9BAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMPILER_INDEX_STORE_ENABLE = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		52BA97836630D2E50EFB51DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.relay.modular.tests;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Relay/Audio/RelayDSP.h;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Relay.app/Contents/MacOS/Relay";
+			};
+			name = Debug;
+		};
+		71F4EFF4B9550541A79E6FCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMPILER_INDEX_STORE_ENABLE = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		7CB4F2CB7DAEE9752ED1E360 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Relay;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.relay.modular;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Relay/Audio/RelayDSP.h;
+			};
+			name = Debug;
+		};
+		B64C6B120C8B6607431DB5A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.relay.modular.tests;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Relay/Audio/RelayDSP.h;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Relay.app/Contents/MacOS/Relay";
+			};
+			name = Release;
+		};
+		F3D9B9C587F1507CA874D0DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Relay;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.relay.modular;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Relay/Audio/RelayDSP.h;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		123F6CBD015F52CA68038BCE /* Build configuration list for PBXNativeTarget "Relay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CB4F2CB7DAEE9752ED1E360 /* Debug */,
+				F3D9B9C587F1507CA874D0DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAE7F6E0ECA548A1858A3109 /* Build configuration list for PBXProject "Relay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2081E5984332363D157E9BAF /* Debug */,
+				71F4EFF4B9550541A79E6FCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E227B8FDC7CB304FEE66DF90 /* Build configuration list for PBXNativeTarget "RelayTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52BA97836630D2E50EFB51DA /* Debug */,
+				B64C6B120C8B6607431DB5A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5E8690DF1DF32EAFC63D97B8 /* XCRemoteSwiftPackageReference "AudioKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/AudioKit.git";
+			requirement = {
+				kind = exactVersion;
+				version = 5.7.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		386B180486283FD3DC6FCC9A /* AudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E8690DF1DF32EAFC63D97B8 /* XCRemoteSwiftPackageReference "AudioKit" */;
+			productName = AudioKit;
+		};
+		D05234B103BCE9E0793C69A9 /* AudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E8690DF1DF32EAFC63D97B8 /* XCRemoteSwiftPackageReference "AudioKit" */;
+			productName = AudioKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 00400E7BA46B4893DB3DAE46 /* Project object */;
+}
